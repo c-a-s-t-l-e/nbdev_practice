@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nbdev_practice"
+dynamic = ["version"]
+description = "A practice repo for nbdev practice."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "c-a-s-t-l-e", email = "email@email.net"}]
+keywords = ['nbdev']
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/c-a-s-t-l-e/nbdev_practice"
+Documentation = "https://c-a-s-t-l-e.github.io/nbdev_practice/"
+
+[project.entry-points.nbdev]
+nbdev_practice = "nbdev_practice._modidx:d"
+
+[tool.setuptools.dynamic]
+version = {attr = "nbdev_practice.__version__"}
+
+[tool.setuptools.packages.find]
+include = ["nbdev_practice"]
+
+[tool.nbdev]

@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "nbdev_practice"
+  site-url: "https://c-a-s-t-l-e.github.io/nbdev_practice"
+  description: "A practice repo for nbdev practice."
+  repo-branch: main
+  repo-url: "https://github.com/c-a-s-t-l-e/nbdev_practice"
